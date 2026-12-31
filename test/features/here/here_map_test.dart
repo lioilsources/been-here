@@ -54,12 +54,12 @@ List<PhotoAsset> _photos() => [
     ),
 ];
 
-/// Double tap, hold, and drag [dy] pixels — negative is up the screen.
 // With Flutter 3.50 flutter_map 8.3.2 leaves its tap detector's 250 ms timers
 // behind after this gesture, so the binding fails the test although every
 // expectation holds. Remove once flutter_map cleans up after itself.
 const _tapTimerLeaks = true;
 
+/// Double tap, hold, and drag [dy] pixels — negative is up the screen.
 Future<void> _doubleTapDrag(WidgetTester tester, {required double dy}) async {
   final map = tester.getCenter(find.byType(FlutterMap).last);
 
