@@ -27,7 +27,7 @@ List<PhotoAsset> _photosAt(
   required int daysAgo,
   String prefix = 'p',
 }) {
-  final now = DateTime.utc(2026, 9, 20, 12);
+  final now = DateTime.now().toUtc();
   return [
     for (var i = 0; i < count; i++)
       PhotoAsset(

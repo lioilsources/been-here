@@ -522,15 +522,13 @@ void _openPhoto(BuildContext context, WidgetRef ref, MapPhoto photo) {
   );
   if (visit == null) return;
 
-  unawaited(
-    Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        builder: (_) => PhotoDetailScreen(
-          visit: visit,
-          center: here.center,
-          radiusMeters: here.radiusMeters,
-          initialAssetId: photo.assetId,
-        ),
+  Navigator.of(context).push(
+    MaterialPageRoute<void>(
+      builder: (_) => PhotoDetailScreen(
+        visit: visit,
+        center: here.center,
+        radiusMeters: here.radiusMeters,
+        initialAssetId: photo.assetId,
       ),
     ),
   );
