@@ -1,5 +1,3 @@
-import 'dart:async';
-
 import 'package:been_here/app/providers.dart';
 import 'package:been_here/core/geo/geo_point.dart';
 import 'package:been_here/domain/memories/relative_age.dart';
@@ -86,15 +84,13 @@ class VisitSection extends ConsumerWidget {
   }
 
   void _open(BuildContext context, int index) {
-    unawaited(
-      Navigator.of(context).push(
-        MaterialPageRoute<void>(
-          builder: (_) => PhotoDetailScreen(
-            visit: visit,
-            center: center,
-            radiusMeters: radiusMeters,
-            initialIndex: index,
-          ),
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => PhotoDetailScreen(
+          visit: visit,
+          center: center,
+          radiusMeters: radiusMeters,
+          initialIndex: index,
         ),
       ),
     );
